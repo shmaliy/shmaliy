@@ -1,0 +1,29 @@
+# Maksym Shmalii
+
+Senior Backend Engineer. I work on architecture and backend: Node.js, TypeScript, PostgreSQL, AWS. In my own projects I also use Go.
+
+In commercial development since 2010. Ukrainian, living in Poland.
+
+## Code to look at
+
+| Repository | What it is | Where to start |
+| --- | --- | --- |
+| [mcp-knowledge-server](https://github.com/shmaliy/mcp-knowledge-server) | A shared knowledge base for AI agents: MCP server in Go on PostgreSQL, with its own OAuth 2.1 and passkey sign-in | One-time codes and refresh token rotation in [`internal/store/oauth.go`](https://github.com/shmaliy/mcp-knowledge-server/blob/main/internal/store/oauth.go) |
+| [algo-games](https://github.com/shmaliy/algo-games) | Browser games where you carry out the algorithm yourself and the opponent answers in the worst possible way. [Play](https://shmaliy.github.io/algo-games/) | Exact minimax in [`scales/model.ts`](https://github.com/shmaliy/algo-games/blob/main/packages/core/src/games/scales/model.ts) |
+
+## What I am building
+
+[Shmalii AI Studio](https://shmalii.com/company/), an IT company where AI agents do the work. I set the architecture, the limits and the checks; the agents write most of the code. With them I develop:
+
+- [Otwiero](https://otwiero.pl/en/), ready-made websites for small businesses in Poland;
+- [Immigrant Hub](https://immigrant-hub.pl/en/), a network of free guides for foreigners in Poland.
+
+## What I write
+
+About what works in that studio and what breaks, at [shmalii.com](https://shmalii.com/):
+
+- [65 tests passed. The article was wrong](https://shmalii.com/articles/tests-that-compliment/)
+- [One form was sent back for rework 31 times](https://shmalii.com/articles/reviewers-without-end/)
+- [The studio wrote me a site. That evening it wrote it again, from scratch](https://shmalii.com/articles/one-site-twice/)
+
+[All articles](https://shmalii.com/articles/) · [RSS](https://shmalii.com/rss.xml) · [About me](https://shmalii.com/about/) · [LinkedIn](https://www.linkedin.com/in/maksym-s-8321957a)
