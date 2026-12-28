@@ -10,6 +10,7 @@ In commercial development since 2010. Ukrainian, living in Poland.
 | --- | --- | --- |
 | [mcp-knowledge-server](https://github.com/shmaliy/mcp-knowledge-server) | A shared knowledge base for AI agents: MCP server in Go on PostgreSQL, with its own OAuth 2.1 and passkey sign-in | One-time codes and refresh token rotation in [`internal/store/oauth.go`](https://github.com/shmaliy/mcp-knowledge-server/blob/main/internal/store/oauth.go) |
 | [algo-games](https://github.com/shmaliy/algo-games) | Browser games where you carry out the algorithm yourself and the opponent answers in the worst possible way. [Play](https://shmaliy.github.io/algo-games/) | Exact minimax in [`scales/model.ts`](https://github.com/shmaliy/algo-games/blob/main/packages/core/src/games/scales/model.ts) |
+| [polish-place-names](https://github.com/shmaliy/polish-place-names) | An [npm package](https://www.npmjs.com/package/polish-place-names) with the names of all 1,026 Polish cities in the right grammatical case. A name it does not know gets no answer instead of a guess | How the accuracy was measured, in [`eval/measure.mjs`](https://github.com/shmaliy/polish-place-names/blob/main/eval/measure.mjs) |
 
 ## What I am building
 
